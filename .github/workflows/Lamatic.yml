@@ -10,8 +10,8 @@ jobs:
     steps:
       - name: POST to Lamatic Webhook
         run: |
-          curl -X POST "${{ secrets.LAMATIC_WEBHOOK_URL }}" \
-          -H "Authorization: Bearer ${{ secrets.LAMATIC_API_KEY }}" \
+          curl -X POST "${{ secrets.LAMATIC_AI_WEBHOOK_URL }}" \
+          -H "Authorization: Bearer ${{ secrets.LAMATIC_AI_WEBHOOK_ID }}" \
           -H "Content-Type: application/json" \
           -d '{
             "issue_number": ${{ github.event.issue.number }},
